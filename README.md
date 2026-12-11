@@ -1,5 +1,5 @@
 ## Hi there 👋
-- 🔭 I’m a bioinformatics PhD student who currently working on NGS, DNA damage, and AI agents for biology
+- 🔭 I’m a bioinformatics PhD student who currently working on NGS, genome instability, and AI agents for biology
 - 👯 I’m always open to collaborations
 - 📫 How to reach me:  msun330@gatech.edu
 <!--
