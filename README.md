@@ -1,6 +1,6 @@
 ## Hi there 👋
-- 🔭 I’m a bioinformatics PhD student who currently working on NGS, genome instability, and AI agents for biology
-- 👯 I’m always open to collaborations
+- 🔭 I have a Ph.D. in Bioinformatics from Georgia Tech and work on NGS-based multi-omics, genome instability, drug discovery, and AI agents for biology
+- 🌐 Personal website: https://mosun330.github.io/\n- 👯 I’m always open to collaborations
 - 📫 How to reach me:  msun330@gatech.edu
 <!--
 **mosun330/mosun330** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
